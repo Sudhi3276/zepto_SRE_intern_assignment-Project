@@ -1,0 +1,12 @@
+{
+  "component_id": "CACHE_CLUSTER_01",
+  "severity": "HIGH",
+  "message": "Latency spike detected - p99 latency 2500ms (threshold: 500ms)",
+  "timestamp": "2024-01-15T10:30:00Z",
+  "metadata": {
+    "p50_latency_ms": 45,
+    "p99_latency_ms": 2500,
+    "error_rate": 0.15,
+    "request_rate": 125000
+  }
+}
